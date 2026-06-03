@@ -5,6 +5,16 @@ I am a Computer Engineering student specializing in building end-to-end data pip
 
 ---
 
+## [AI Code Auditor](https://github.com/YOUR_USERNAME/Your-Repo-Name) | Multi-Agent LLM Orchestration
+
+*An autonomous, state-driven framework designed to execute deep security and performance audits on production codebases.*
+* **The Architecture:** Engineered a complex state-graph utilizing LangGraph and Gemini to orchestrate concurrent, specialized AI agents.
+* **The Pipeline:** Automates the ingestion of raw code, routes it through specialized analysis nodes (Security, Performance, Syntax), and synthesizes actionable, cross-verified recommendations.
+* **Recognition:** 🏆 Runner-Up at the TenzorX National AI Hackathon.
+* **Status:** 🚀 Deployed
+
+---
+
 ## 🚀 The 5-Project Production Roadmap
 I am currently executing a rigorous engineering sprint to build and deploy five flagship architectures that demonstrate depth across data engineering, traditional ML optimization, deep learning, and cloud infrastructure.
 
