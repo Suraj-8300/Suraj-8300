@@ -5,7 +5,7 @@ I am a Computer Engineering student specializing in building end-to-end data pip
 
 ---
 
-## [AI Code Auditor](https://github.com/YOUR_USERNAME/Your-Repo-Name) | Multi-Agent LLM Orchestration
+## [CodeAuditAI](https://github.com/Suraj-8300/CodeAuditAI) | Multi-Agent LLM Orchestration
 
 *An autonomous, state-driven framework designed to execute deep security and performance audits on production codebases.*
 * **The Architecture:** Engineered a complex state-graph utilizing LangGraph and Gemini to orchestrate concurrent, specialized AI agents.
