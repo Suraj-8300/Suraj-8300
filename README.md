@@ -1,47 +1,41 @@
-# 0xSuraj | Computer Engineering @ Nagpur 🇮🇳
+# Hi, I'm Suraj Dhere 👋
 
-### ⚡ "Building agents that live in the kernel, one line of Python at a time."
-
----
-
-## 🛠️ The Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Fedora-5199DE?style=for-the-badge&logo=fedora&logoColor=white" />
-  <img src="https://img.shields.io/badge/KDE%20Plasma-27ae60?style=for-the-badge&logo=kde&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
+### Data Engineer & Machine Learning Solutions Developer
+I am a Computer Engineering student specializing in building end-to-end data pipelines, production-grade machine learning systems, and resilient cloud architectures. I focus on moving past isolated scripts and local notebooks to engineer robust, distributed systems that solve messy, real-world data fragmentation.
 
 ---
 
-## 🚀 Current Research & Focus
-- **Agentic AI:** Developing autonomous agents capable of complex task execution.
-- **RAG Systems:** Deep-diving into vector embeddings and Retrieval-Augmented Generation for specialized knowledge bases.
-- **Data Engineering:** Wrangling large datasets with Pandas and NumPy for predictive modeling.
+## 🚀 The 5-Project Production Roadmap
+I am currently executing a rigorous engineering sprint to build and deploy five flagship architectures that demonstrate depth across data engineering, traditional ML optimization, deep learning, and cloud infrastructure.
 
-## 🐧 The Environment
-> **OS:** Fedora KDE Plasma (Customized for transparency and focus)  
-> **Shell:** Zsh with a "hacker-minimalist" aesthetic  
-> **Editor:** VS Code / Neovim  
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME_HERE&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
+| Project | Domain | Key Architecture & Tech Stack | Status |
+| :--- | :--- | :--- | :--- |
+| **[UrbanLens](https://github.com/YOUR_USERNAME/UrbanLens)** | Data Engineering | Custom asynchronous Python scrapers, TomTom/WAQI APIs, PostgreSQL, automated nightly cron-jobs, Power BI dashboards tracking Nagpur regional infrastructure scaling. | 🏗️ In Progress |
+| **Macro-Economic Asset Predictor** | Machine Learning | XGBoost & Random Forest Regressors, Pandas feature engineering, FRED API economic indicator ingest, Streamlit UI predicting digital asset volatility. | 📅 Planned |
+| **Geospatial Change Tracker** | Deep Learning | PyTorch, U-Net CNN architectures, GeoPandas, processing temporal satellite imagery datasets for environmental tracking. | 📅 Planned |
+| **Serverless Data Lake Gateway** | Cloud Systems | Infrastructure as Code (Terraform), AWS Lambda, Docker containers, automated data ingestion pipelines simulated via LocalStack. | 📅 Planned |
+| **Project 5** | System Integration | Final master architecture tying all upstream modules into a singular distributed ecosystem. | 🔒 Locked |
 
 ---
 
-## 🌌 Beyond the Terminal
-- **MCU Buff:** Can probably recite the timeline of the Multiverse Saga from memory.
-- **Urban Exploration:** Keeping an eye on the evolving infrastructure and architecture of Nagpur.
-- **Wildcard:** Currently exploring **Classical Economics** to understand how digital markets behave differently than physical ones.
+## 🛠️ Technical Competencies
+
+* **Languages & Core:** Python, SQL, C++, Core Java
+* **Data Engineering & Databases:** PostgreSQL, Relational DBMS Design, Advanced ETL Pipelines, Data Ingestion Strategy
+* **Machine Learning & Frameworks:** Scikit-Learn, Pandas, NumPy, PyTorch, XGBoost
+* **Developer Environment & Tools:** Linux (Fedora), Git, Docker, Power BI, Web Scraping (BeautifulSoup/Selenium)
 
 ---
 
-## 📫 Let's Connect
-- **LinkedIn:** [Insert your link]
-- **Discord:** [Insert your handle]
-- **Portfolio:** [Insert Link/Linktree]
+## 📊 Core Engineering Principles
+* **Just-In-Time Architecture:** Building modular systems designed around clear, real-world problem statements rather than isolated tutorials.
+* **Data Integrity First:** Prioritizing data validation, cleaning, and schema integrity before feeding downstream analytical or predictive models.
+* **Deterministic Optimization:** Leveraging deep knowledge of Data Structures, Algorithms, and Analysis (DSA/DAA) to write highly performant, low-latency execution blocks.
+
+---
+
+## 📬 Connect With Me
+* **LinkedIn:** [surajdhere8300](https://www.linkedin.com/in/surajdhere8300/)
+* **Email:** [surajdhere8300@gmail.com](surajdhere8300@gmail.com)
+
+*“We design for the edge cases; the happy paths take care of themselves.”*
